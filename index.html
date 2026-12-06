@@ -1,26 +1,284 @@
-HIMMA | Les idées prennent vie en images * { margin: 0; padding: 0; box-sizing: border-box; } body { font-family: Arial, sans-serif; background: #0b1220; color: white; line-height: 1.7; } header { background: #111d33; padding: 20px; text-align: center; } .logo { width: 130px; max-height: 130px; object-fit: contain; margin-bottom: 10px; } nav { margin-top: 15px; } nav a { color: white; text-decoration: none; margin: 10px; font-size: 14px; } .hero { padding: 100px 20px; text-align: center; background: linear-gradient(135deg, #101c33, #243956); } .hero h1 { font-size: 48px; color: #e6bd70; letter-spacing: 5px; } .hero p { font-size: 20px; margin: 15px 0; } .button { display: inline-block; margin-top: 20px; padding: 12px 25px; background: #d6ad61; color: #101522; text-decoration: none; border-radius: 5px; font-weight: bold; } section { padding: 65px 20px; text-align: center; } section h2 { color: #e6bd70; font-size: 30px; margin-bottom: 25px; } .description { max-width: 750px; margin: auto; } .services { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-top: 30px; } .card { background: #17243a; padding: 25px; width: 240px; border-radius: 10px; } .card h3 { color: #e6bd70; margin-bottom: 10px; } .contact { background: #111d33; } footer { background: #070c15; padding: 25px; text-align: center; color: #aaa; font-size: 14px; } @media(max-width:600px) { .hero h1 { font-size: 35px; } nav a { display: inline-block; } } Accueil À propos Nos domaines Contact 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-HIMMA 
+  <title>HIMMA | Communication, Photographie et Audiovisuel</title>
 
-Les idées prennent vie en images.
+  <meta name="description" content="HIMMA : créativité, photographie, production audiovisuelle et communication. Les idées prennent vie en images.">
 
-Créativité • Image • Communication
+  <meta name="keywords" content="HIMMA, photographie, audiovisuel, communication, création graphique, vidéo">
 
-Découvrir HIMMA 
+  <meta name="author" content="HIMMA">
 
-À propos de HIMMA 
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-HIMMA est un univers dédié à la communication, à la photographie, à la création graphique et à la production audiovisuelle. Notre ambition est de valoriser les idées, raconter des histoires et donner une nouvelle dimension aux images. </p> Nos domaines d'activité <div class="services"> <div class="card"> <h3>Photographie</h3> <p>Capturer les instants et immortaliser les moments importants.</p> </div> <div class="card"> <h3>Audiovisuel</h3> <p>Raconter des histoires à travers la vidéo et l'image.</p> </div> <div class="card"> <h3>Communication</h3> <p>Valoriser les projets, les personnes et les organisations.</p> </div> <div class="card"> <h3>Création graphique</h3> <p>Donner une identité visuelle aux idées et aux projets.</p> </div> </div> Notre vision 
+    body {
+      font-family: Arial, sans-serif;
+      background: #081426;
+      color: white;
+      line-height: 1.6;
+    }
 
-Faire de la créativité un moyen d'expression, de valorisation et de connexion entre les personnes. 
+    header {
+      padding: 20px 8%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #07101f;
+      border-bottom: 1px solid #c9a44c;
+    }
 
-Contact 
+    .logo {
+      width: 85px;
+      height: 85px;
+      object-fit: contain;
+      border-radius: 10px;
+    }
 
-Pour toute collaboration ou demande d'information, retrouvez HIMMA sur ses réseaux sociaux.
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
 
-© 2026 HIMMA. Tous droits réservés.
+    nav a:hover {
+      color: #e2bd65;
+    }
 
-Les idées prennent vie en images.
+    .hero {
+      text-align: center;
+      padding: 75px 20px;
+      background: linear-gradient(135deg, #102442, #081426);
+    }
+
+    .hero img {
+      width: 180px;
+      height: 180px;
+      object-fit: contain;
+      margin-bottom: 20px;
+      border-radius: 15px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      color: #e2bd65;
+      letter-spacing: 5px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 15px auto;
+      color: #d6dce5;
+      font-size: 18px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 28px;
+      background: #c9a44c;
+      color: #081426;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 65px 8%;
+      text-align: center;
+    }
+
+    h2 {
+      color: #e2bd65;
+      font-size: 30px;
+      margin-bottom: 25px;
+    }
+
+    .about {
+      max-width: 800px;
+      margin: auto;
+      color: #d6dce5;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+      margin-top: 35px;
+    }
+
+    .card {
+      background: #11233d;
+      padding: 30px 20px;
+      border: 1px solid #34445b;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #e2bd65;
+    }
+
+    .icon {
+      font-size: 45px;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      color: #e2bd65;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #d6dce5;
+      font-size: 14px;
+    }
+
+    .vision {
+      background: #102442;
+    }
+
+    .contact p {
+      margin: 10px 0;
+      color: #d6dce5;
+    }
+
+    footer {
+      background: #050c17;
+      text-align: center;
+      padding: 22px;
+      color: #aeb8c7;
+      font-size: 13px;
+    }
+
+    @media(max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav a {
+        margin: 0 8px;
+      }
+
+      .hero h1 {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <img class="logo" src="IMG-20261204-WA9457.jpg" alt="Logo HIMMA">
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#apropos">À propos</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero" id="accueil">
+      <img src="IMG-20261204-WA9457.jpg" alt="Logo HIMMA">
+      <h1>HIMMA</h1>
+      <p>Les idées prennent vie en images.</p>
+      <p>
+        Créativité, image et communication au service
+        de vos idées et de vos projets.
+      </p>
+      <a href="#services" class="button">Découvrir nos activités</a>
+    </div>
+
+    <section id="apropos">
+      <h2>Qui sommes-nous ?</h2>
+      <div class="about">
+        <p>
+          HIMMA est une identité créative tournée vers la communication,
+          la photographie et la production audiovisuelle.
+          Notre ambition est de valoriser les idées, les personnes
+          et les projets à travers des contenus visuels et créatifs.
+        </p>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>Nos domaines d'activité</h2>
+
+      <div class="services">
+
+        <div class="card">
+          <div class="icon">📷</div>
+          <h3>Photographie</h3>
+          <p>
+            Capturer les moments, raconter des histoires
+            et valoriser les personnes en images.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="icon">🎥</div>
+          <h3>Audiovisuel</h3>
+          <p>
+            Création de vidéos, reportages visuels
+            et contenus audiovisuels.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="icon">🎨</div>
+          <h3>Création graphique</h3>
+          <p>
+            Conception de visuels, affiches,
+            identités graphiques et supports numériques.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="icon">💬</div>
+          <h3>Communication</h3>
+          <p>
+            Valorisation des projets, communication digitale
+            et relations avec les publics.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="vision">
+      <h2>Notre vision</h2>
+      <p>
+        Faire de chaque idée une histoire,
+        de chaque image un message et de chaque projet
+        une occasion de communiquer autrement.
+      </p>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>Vous avez un projet ou une idée à valoriser ?</p>
+      <p>Retrouvez HIMMA sur les réseaux sociaux.</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 HIMMA — Les idées prennent vie en images.
+  </footer>
+
+</body>
+  </html>
 
 
 
